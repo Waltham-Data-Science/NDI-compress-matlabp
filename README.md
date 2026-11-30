@@ -29,7 +29,7 @@ Details:
 
 - It needs the repository secret `NDI_COMPRESS_READ_TOKEN`, a token with read
   access to Waltham-Data-Science/NDI-compress. Without it the run prints
-  `NOT BUILT: secret NDI_COMPRESS_READ_TOKEN missing` and succeeds; nothing is
+  `NOT BUILT: secret NDI_COMPRESS_READ_TOKEN missing` and fails; nothing is
   built or committed.
 - It runs only for pushes to `V2`, refuses any other ref, and pushes only to
   `V2` (no force-push; a push that is not a fast-forward fails).
